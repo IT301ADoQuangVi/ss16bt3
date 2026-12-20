@@ -17,7 +17,7 @@ def parse_items(text):
 
     for part in text.split(","):
         line = part.strip()
-        match = re.fullmatch(r"([A-Za-z0-9]{2,8})\\s*[xX]\\s*(\\d+)", line)
+        match = re.fullmatch(r"([A-Za-z0-9]{2,8})\s*[xX]\s*(\d+)", line)
         if match is None:
             raise ValueError(f"Dòng thuốc sai dạng: {line}")
 
