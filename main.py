@@ -31,12 +31,12 @@ def main():
                     print(f"Lỗi: {error}")
             case "2":
                 phone = input("Số điện thoại: ")
+                print("1. Danh sách đơn  2. Thuốc mua nhiều nhất")
+                sub_choice = input("Chọn: ").strip()
                 try:
-                    order_ids = orders_of(book, phone)
-                    print("1. Danh sách đơn  2. Thuốc mua nhiều nhất")
-                    sub_choice = input("Chọn: ").strip()
                     match sub_choice:
                         case "1":
+                            order_ids = orders_of(book, phone)
                             print("Các đơn: " + ", ".join(order_ids))
                         case "2":
                             code, quantity = top_medicine(book, phone)
